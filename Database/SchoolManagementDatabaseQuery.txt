@@ -1,0 +1,342 @@
+
+CREATE DATABASE SchoolManagementDB;
+GO
+
+USE SchoolManagementDB;
+GO
+
+
+CREATE TABLE Students
+(
+    StudentId INT IDENTITY(1,1) PRIMARY KEY,
+
+    AdmissionNo VARCHAR(20) NOT NULL UNIQUE,
+
+    StudentName VARCHAR(100) NOT NULL,
+
+    Class VARCHAR(20) NOT NULL,
+
+    Division VARCHAR(10),
+
+    DateOfBirth DATE,
+
+    ParentName VARCHAR(100),
+
+    ContactNo VARCHAR(15),
+
+    Address VARCHAR(250),
+
+    AdmissionDate DATE NOT NULL
+        DEFAULT GETDATE(),
+
+    IsActive BIT NOT NULL
+        DEFAULT 1
+);
+GO
+
+
+CREATE TABLE Staff
+(
+    StaffId INT IDENTITY(1,1) PRIMARY KEY,
+
+    StaffName VARCHAR(100) NOT NULL,
+
+    Designation VARCHAR(50) NOT NULL,
+
+    Department VARCHAR(50),
+
+    JoiningDate DATE NOT NULL,
+
+    ContactNo VARCHAR(15),
+
+    BasicSalary DECIMAL(10,2) NOT NULL,
+
+    IsActive BIT NOT NULL DEFAULT 1,
+
+    CONSTRAINT CK_Staff_Salary
+        CHECK (BasicSalary >= 0)
+);
+GO
+
+CREATE TABLE FeePayments
+(
+    PaymentId INT IDENTITY(1,1) PRIMARY KEY,
+
+    StudentId INT NOT NULL,
+
+    Amount DECIMAL(10,2) NOT NULL,
+
+    PaymentDate DATE NOT NULL,
+
+    PaymentMode VARCHAR(20) NOT NULL,
+
+    ReceiptNumber VARCHAR(30) NOT NULL UNIQUE,
+
+    AcademicYear VARCHAR(9) NOT NULL,
+
+    CONSTRAINT FK_FeePayments_Students
+        FOREIGN KEY (StudentId)
+        REFERENCES Students(StudentId),
+
+    CONSTRAINT CK_FeePayments_Amount
+        CHECK (Amount > 0),
+
+    CONSTRAINT CK_FeePayments_Mode
+        CHECK (PaymentMode IN
+        ('Cash', 'UPI', 'Card', 'Bank Transfer'))
+);
+GO
+
+
+CREATE TABLE SalaryPayments
+(
+    SalaryPaymentId INT IDENTITY(1,1) PRIMARY KEY,
+
+    StaffId INT NOT NULL,
+
+    SalaryMonth TINYINT NOT NULL,
+
+    SalaryYear SMALLINT NOT NULL,
+
+    Amount DECIMAL(10,2) NOT NULL,
+
+    PaymentDate DATE NULL,
+
+    PaymentStatus VARCHAR(20) NOT NULL
+        DEFAULT 'Pending',
+
+    TransactionReference VARCHAR(50),
+
+    CONSTRAINT FK_SalaryPayments_Staff
+        FOREIGN KEY (StaffId)
+        REFERENCES Staff(StaffId),
+
+    CONSTRAINT UQ_Staff_Month_Year
+        UNIQUE (StaffId, SalaryMonth, SalaryYear),
+
+    CONSTRAINT CK_Salary_Month
+        CHECK (SalaryMonth BETWEEN 1 AND 12),
+
+    CONSTRAINT CK_Salary_Amount
+        CHECK (Amount > 0),
+
+    CONSTRAINT CK_Salary_Status
+        CHECK (PaymentStatus IN ('Pending', 'Paid'))
+);
+GO
+
+
+
+SELECT * FROM Students;
+
+SELECT * FROM FeePayments;
+
+SELECT * FROM Staff;
+
+SELECT * FROM SalaryPayments;
+
+
+
+CREATE TABLE StudentFeeAccounts
+(
+    StudentFeeId INT IDENTITY(1,1) PRIMARY KEY,
+
+    StudentId INT NOT NULL,
+
+    AcademicYear VARCHAR(9) NOT NULL,
+
+    TotalFees DECIMAL(10,2) NOT NULL,
+
+    CONSTRAINT FK_StudentFeeAccounts_Students
+        FOREIGN KEY (StudentId)
+        REFERENCES Students(StudentId),
+
+    CONSTRAINT UQ_Student_AcademicYear
+        UNIQUE (StudentId, AcademicYear),
+
+    CONSTRAINT CK_TotalFees
+        CHECK (TotalFees >= 0)
+);
+GO
+
+ALTER TABLE FeePayments
+ADD CONSTRAINT FK_FeePayments_StudentFeeAccounts
+FOREIGN KEY (StudentId, AcademicYear)
+REFERENCES StudentFeeAccounts(StudentId, AcademicYear);
+GO
+
+
+
+INSERT INTO Students
+(
+    AdmissionNo,
+    StudentName,
+    Class,
+    Division,
+    DateOfBirth,
+    ParentName,
+    ContactNo,
+    Address
+)
+VALUES
+(
+    'ADM001',
+    'Rahul Sharma',
+    '10',
+    'A',
+    '2010-05-15',
+    'Rajesh Sharma',
+    '9876543210',
+    'Thane'
+),
+(
+    'ADM002',
+    'Amit Verma',
+    '9',
+    'B',
+    '2011-08-20',
+    'Suresh Verma',
+    '9876543211',
+    'Mumbai'
+),
+(
+    'ADM003',
+    'Priya Singh',
+    '10',
+    'A',
+    '2010-11-10',
+    'Ramesh Singh',
+    '9876543212',
+    'Navi Mumbai'
+);
+GO
+
+
+
+INSERT INTO StudentFeeAccounts
+(StudentId, AcademicYear, TotalFees)
+VALUES
+(1, '2026-2027', 30000),
+(2, '2026-2027', 25000),
+(3, '2026-2027', 35000);
+GO
+
+
+INSERT INTO FeePayments
+(
+    StudentId,
+    Amount,
+    PaymentDate,
+    PaymentMode,
+    ReceiptNumber,
+    AcademicYear
+)
+VALUES
+(1, 10000, '2026-06-10', 'UPI', 'REC001', '2026-2027'),
+(1, 10000, '2026-09-10', 'Cash', 'REC002', '2026-2027'),
+(2, 25000, '2026-06-15', 'Card', 'REC003', '2026-2027'),
+(3, 15000, '2026-07-10', 'UPI', 'REC004', '2026-2027');
+GO
+
+
+INSERT INTO Staff
+(
+    StaffName,
+    Designation,
+    Department,
+    JoiningDate,
+    ContactNo,
+    BasicSalary
+)
+VALUES
+(
+    'Anita Sharma',
+    'Teacher',
+    'Mathematics',
+    '2022-06-01',
+    '9876543220',
+    25000
+),
+(
+    'Rakesh Patil',
+    'Teacher',
+    'Science',
+    '2021-04-01',
+    '9876543221',
+    30000
+),
+(
+    'Meena Shah',
+    'Accountant',
+    'Accounts',
+    '2023-01-10',
+    '9876543222',
+    22000
+);
+GO
+
+
+INSERT INTO SalaryPayments
+(
+    StaffId,
+    SalaryMonth,
+    SalaryYear,
+    Amount,
+    PaymentDate,
+    PaymentStatus
+)
+VALUES
+(1, 12, 2026, 25000, '2026-12-01', 'Paid'),
+(2, 12, 2026, 30000, NULL, 'Pending'),
+(3, 12, 2026, 22000, '2026-12-01', 'Paid');
+GO
+
+
+SELECT
+    S.StudentId,
+    S.StudentName,
+    S.Class,
+    F.AcademicYear,
+    F.TotalFees,
+    ISNULL(SUM(P.Amount), 0) AS PaidFees,
+
+    F.TotalFees - ISNULL(SUM(P.Amount), 0)
+        AS PendingFees
+
+FROM Students S
+
+INNER JOIN StudentFeeAccounts F
+    ON S.StudentId = F.StudentId
+
+LEFT JOIN FeePayments P
+    ON F.StudentId = P.StudentId
+    AND F.AcademicYear = P.AcademicYear
+
+GROUP BY
+    S.StudentId,
+    S.StudentName,
+    S.Class,
+    F.AcademicYear,
+    F.TotalFees;
+
+
+    
+SELECT
+    S.StaffName,
+    S.Designation,
+    S.BasicSalary,
+    SP.SalaryMonth,
+    SP.SalaryYear,
+    SP.Amount,
+    SP.PaymentStatus
+
+FROM Staff S
+
+INNER JOIN SalaryPayments SP
+    ON S.StaffId = SP.StaffId;
+
+
+    USE SchoolManagementDB;
+
+SELECT * FROM Students 
+
