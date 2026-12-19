@@ -3,16 +3,92 @@
   "WorkspaceRootPath": "C:\\Work\\SchoolManagementSystem\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|c:\\work\\schoolmanagementsystem\\studentadd.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Work\\SchoolManagementSystem\\Account\\Login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Account\\Login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|C:\\Work\\SchoolManagementSystem\\principaldashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|solutionrelative:principaldashboard.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|C:\\Work\\SchoolManagementSystem\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|solutionrelative:site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|C:\\Work\\SchoolManagementSystem\\site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|solutionrelative:site.master.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|C:\\Work\\SchoolManagementSystem\\site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|solutionrelative:site.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|C:\\Work\\SchoolManagementSystem\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|C:\\Work\\SchoolManagementSystem\\accessdenied.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|solutionrelative:accessdenied.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|C:\\Work\\SchoolManagementSystem\\accessdenied.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|solutionrelative:accessdenied.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|C:\\Work\\SchoolManagementSystem\\salarydashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|solutionrelative:salarydashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|C:\\Work\\SchoolManagementSystem\\principaldashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|solutionrelative:principaldashboard.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|C:\\Work\\SchoolManagementSystem\\studentadd.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|solutionrelative:studentadd.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|c:\\work\\schoolmanagementsystem\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "AbsoluteMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|C:\\Work\\SchoolManagementSystem\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
       "RelativeMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|solutionrelative:default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|c:\\work\\schoolmanagementsystem\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "AbsoluteMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|C:\\Work\\SchoolManagementSystem\\content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
       "RelativeMoniker": "D:0:0:{7F86C66A-9051-4145-8CA6-CCA29548D989}|SchoolManagementSystem.csproj|solutionrelative:content\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Work\\SchoolManagementSystem\\Account\\Logout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Account\\Logout.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Work\\SchoolManagementSystem\\Account\\Logout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Account\\Logout.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Work\\SchoolManagementSystem\\Admin\\UserManagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Admin\\UserManagement.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Work\\SchoolManagementSystem\\Admin\\UserManagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Admin\\UserManagement.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Work\\SchoolManagementSystem\\Account\\SetupAdmin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Account\\SetupAdmin.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Work\\SchoolManagementSystem\\Account\\SetupAdmin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Account\\SetupAdmin.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Work\\SchoolManagementSystem\\Account\\Login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Account\\Login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Work\\SchoolManagementSystem\\Helpers\\AuthHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Helpers\\AuthHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Work\\SchoolManagementSystem\\Helpers\\PasswordHasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Helpers\\PasswordHasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,11 +98,256 @@
       "DocumentGroups": [
         {
           "DockedHeight": 285,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Logout.aspx.cs",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Account\\Logout.aspx.cs",
+              "RelativeDocumentMoniker": "Account\\Logout.aspx.cs",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\Account\\Logout.aspx.cs",
+              "RelativeToolTip": "Account\\Logout.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:54:19.601Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Logout.aspx",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Account\\Logout.aspx",
+              "RelativeDocumentMoniker": "Account\\Logout.aspx",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\Account\\Logout.aspx",
+              "RelativeToolTip": "Account\\Logout.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-12T13:54:19.633Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "PrincipalDashboard.aspx",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\PrincipalDashboard.aspx",
+              "RelativeDocumentMoniker": "PrincipalDashboard.aspx",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\PrincipalDashboard.aspx",
+              "RelativeToolTip": "PrincipalDashboard.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-12T13:54:19.633Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserManagement.aspx.cs",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Admin\\UserManagement.aspx.cs",
+              "RelativeDocumentMoniker": "Admin\\UserManagement.aspx.cs",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\Admin\\UserManagement.aspx.cs",
+              "RelativeToolTip": "Admin\\UserManagement.aspx.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAgwKwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:54:19.648Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserManagement.aspx",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Admin\\UserManagement.aspx",
+              "RelativeDocumentMoniker": "Admin\\UserManagement.aspx",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\Admin\\UserManagement.aspx",
+              "RelativeToolTip": "Admin\\UserManagement.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-12T13:54:19.648Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SetupAdmin.aspx.cs",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Account\\SetupAdmin.aspx.cs",
+              "RelativeDocumentMoniker": "Account\\SetupAdmin.aspx.cs",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\Account\\SetupAdmin.aspx.cs",
+              "RelativeToolTip": "Account\\SetupAdmin.aspx.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAgwIQAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:54:19.664Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SetupAdmin.aspx",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Account\\SetupAdmin.aspx",
+              "RelativeDocumentMoniker": "Account\\SetupAdmin.aspx",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\Account\\SetupAdmin.aspx",
+              "RelativeToolTip": "Account\\SetupAdmin.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-12T13:54:19.664Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Account\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "Account\\Login.aspx.cs",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\Account\\Login.aspx.cs",
+              "RelativeToolTip": "Account\\Login.aspx.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAgwL0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:54:19.679Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Account\\Login.aspx",
+              "RelativeDocumentMoniker": "Account\\Login.aspx",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\Account\\Login.aspx",
+              "RelativeToolTip": "Account\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-12T13:54:19.679Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AuthHelper.cs",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Helpers\\AuthHelper.cs",
+              "RelativeDocumentMoniker": "Helpers\\AuthHelper.cs",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\Helpers\\AuthHelper.cs",
+              "RelativeToolTip": "Helpers\\AuthHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:54:19.695Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Helpers\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "Helpers\\PasswordHasher.cs",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\Helpers\\PasswordHasher.cs",
+              "RelativeToolTip": "Helpers\\PasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:54:19.695Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Site.Master.designer.cs",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Site.Master.designer.cs",
+              "RelativeDocumentMoniker": "Site.Master.designer.cs",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\Site.Master.designer.cs",
+              "RelativeToolTip": "Site.Master.designer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:54:19.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Site.Master",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Site.Master",
+              "RelativeDocumentMoniker": "Site.Master",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\Site.Master",
+              "RelativeToolTip": "Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-12T13:54:19.57Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Site.Master.cs",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Site.Master.cs",
+              "RelativeDocumentMoniker": "Site.Master.cs",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\Site.Master.cs",
+              "RelativeToolTip": "Site.Master.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA3wB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:54:19.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AccessDenied.aspx.cs",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\AccessDenied.aspx.cs",
+              "RelativeDocumentMoniker": "AccessDenied.aspx.cs",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\AccessDenied.aspx.cs",
+              "RelativeToolTip": "AccessDenied.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:54:19.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccessDenied.aspx",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\AccessDenied.aspx",
+              "RelativeDocumentMoniker": "AccessDenied.aspx",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\AccessDenied.aspx",
+              "RelativeToolTip": "AccessDenied.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-12-12T13:54:19.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SalaryDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\SalaryDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "SalaryDashboard.aspx.cs",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\SalaryDashboard.aspx.cs",
+              "RelativeToolTip": "SalaryDashboard.aspx.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:54:19.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PrincipalDashboard.aspx.cs",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\PrincipalDashboard.aspx.cs",
+              "RelativeDocumentMoniker": "PrincipalDashboard.aspx.cs",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\PrincipalDashboard.aspx.cs",
+              "RelativeToolTip": "PrincipalDashboard.aspx.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-12T13:54:19.633Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Work\\SchoolManagementSystem\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwC4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-12-12T13:54:19.711Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "Default.aspx",
               "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Default.aspx",
               "RelativeDocumentMoniker": "Default.aspx",
@@ -34,13 +355,11 @@
               "RelativeToolTip": "Default.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-12-06T15:20:44.751Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
+              "WhenOpened": "2026-12-06T15:20:44.751Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 10,
               "Title": "StudentAdd.aspx",
               "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\StudentAdd.aspx",
               "RelativeDocumentMoniker": "StudentAdd.aspx",
@@ -48,13 +367,11 @@
               "RelativeToolTip": "StudentAdd.aspx",
               "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
-              "WhenOpened": "2026-12-06T15:17:08.797Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
+              "WhenOpened": "2026-12-06T15:17:08.797Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 12,
               "Title": "Site.css",
               "DocumentMoniker": "C:\\Work\\SchoolManagementSystem\\Content\\Site.css",
               "RelativeDocumentMoniker": "Content\\Site.css",
@@ -62,9 +379,7 @@
               "RelativeToolTip": "Content\\Site.css",
               "ViewState": "AgIAADQAAAAAAAAAAAAuwGkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-12-06T15:15:58.545Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
+              "WhenOpened": "2026-12-06T15:15:58.545Z"
             }
           ]
         }
